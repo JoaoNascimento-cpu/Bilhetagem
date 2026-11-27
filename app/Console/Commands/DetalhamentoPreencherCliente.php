@@ -180,7 +180,7 @@ class DetalhamentoPreencherCliente extends Command
 
         $novaAba = $spreadsheet->createSheet($indice);
         $novaAba->setTitle($titulo);
-        $novaAba->fromArray($novasLinhas, null, 'A1');
+        $novaAba->fromArray($novasLinhas, null, 'A1', true);
 
         foreach (range('A', $novaAba->getHighestColumn()) as $coluna) {
             $novaAba->getColumnDimension($coluna)->setAutoSize(true);
